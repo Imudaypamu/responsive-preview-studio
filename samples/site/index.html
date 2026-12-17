@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipeline Health – Responsive demo</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">◆ DataForge</div>
+    <nav class="nav">
+      <a href="#">Overview</a>
+      <a href="#">Jobs</a>
+      <a href="#">Costs</a>
+      <a class="tiny" href="#">?</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Pipeline health at a glance</h1>
+      <p>Glue, EMR and Airflow runs from the last 24 hours.</p>
+    </section>
+    <section class="kpis">
+      <div class="kpi"><span>Runs</span><b>1,284</b></div>
+      <div class="kpi"><span>Failed</span><b>17</b></div>
+      <div class="kpi"><span>Avg duration</span><b>6m 12s</b></div>
+      <div class="kpi"><span>Cost</span><b>$412</b></div>
+    </section>
+    <section class="runs">
+      <h2>Recent runs</h2>
+      <table class="runs-table">
+        <tr><th>Job</th><th>Engine</th><th>Status</th><th>Started</th><th>Duration</th><th>DPU hours</th><th>Owner</th></tr>
+        <tr><td>orders_curated_nightly</td><td>Glue 4.0</td><td>Succeeded</td><td>02:30 UTC</td><td>7m 41s</td><td>1.28</td><td>data-eng</td></tr>
+        <tr><td>clickstream_sessionize</td><td>EMR 7.1</td><td>Failed</td><td>03:05 UTC</td><td>22m 10s</td><td>—</td><td>analytics</td></tr>
+      </table>
+    </section>
+    <p class="legal">Data refreshed every 5 minutes. Times shown in UTC.</p>
+  </main>
+</body>
+</html>

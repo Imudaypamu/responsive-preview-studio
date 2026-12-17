@@ -1,0 +1,39 @@
+{
+  "name": "responsive-preview-studio",
+  "displayName": "Responsive Preview Studio",
+  "description": "Preview HTML on phones, tablets and desktops side by side inside VS Code, with live reload, synced scrolling, CSS breakpoint shortcuts, Alt+click to jump to the source line, and automatic detection of horizontal overflow, small tap targets, tiny text and oversized images.",
+  "version": "1.0.0",
+  "publisher": "imudaypamu",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#0b3d91", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/Imudaypamu/responsive-preview-studio.git" },
+  "bugs": { "url": "https://github.com/Imudaypamu/responsive-preview-studio/issues" },
+  "homepage": "https://github.com/Imudaypamu/responsive-preview-studio#readme",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Visualization", "Other"],
+  "keywords": ["responsive", "preview", "mobile", "html", "css", "live reload", "device", "breakpoints", "frontend", "viewport"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "responsivePreview.open", "title": "Open Responsive Preview", "category": "Responsive Preview", "icon": "$(device-mobile)" },
+      { "command": "responsivePreview.openSample", "title": "Open Sample Site", "category": "Responsive Preview" }
+    ],
+    "menus": {
+      "editor/title": [{ "command": "responsivePreview.open", "when": "resourceLangId == html", "group": "navigation@8" }],
+      "explorer/context": [{ "command": "responsivePreview.open", "when": "resourceExtname =~ /\\.html?$/", "group": "navigation@9" }]
+    },
+    "keybindings": [{ "command": "responsivePreview.open", "key": "ctrl+alt+r", "mac": "cmd+alt+r", "when": "editorLangId == html" }],
+    "configuration": {
+      "title": "Responsive Preview Studio",
+      "properties": {
+        "responsivePreview.devices": { "type": "array", "items": { "type": "string" }, "default": ["iphone-se", "pixel-8", "ipad-mini", "laptop"], "description": "Devices shown by default: iphone-se, iphone-15, pixel-8, galaxy-fold, ipad-mini, ipad-pro, laptop, desktop." },
+        "responsivePreview.scale": { "type": "string", "default": "fit", "enum": ["fit", "0.5", "0.75", "1"], "description": "Default frame scale." },
+        "responsivePreview.liveReload": { "type": "boolean", "default": true, "description": "Reload frames while you type." },
+        "responsivePreview.reloadDelay": { "type": "number", "default": 350, "description": "Debounce delay (ms) for live reload." }
+      }
+    }
+  },
+  "scripts": { "test": "node test/run.js", "package": "npx @vscode/vsce package" }
+}
