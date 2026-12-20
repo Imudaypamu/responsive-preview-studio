@@ -1,5 +1,7 @@
 # 📱 Responsive Preview Studio
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/responsive-preview-studio](https://github.com/Imudaypamu/responsive-preview-studio)
+
 ![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.85-007ACC?logo=visualstudiocode) ![License](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 
 **See your page on an iPhone, a Pixel, an iPad and a laptop at the same time, right next to your code.** Responsive Preview Studio renders the HTML file you're editing in real device-sized frames, so CSS media queries apply per device. It reloads as you type, keeps scrolling in sync, and tells you which element breaks the layout on which device. **Alt+click** anything in a preview to jump to its line in the source.
@@ -102,5 +104,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/responsive-preview-studio](https://github.com/Imudaypamu/responsive-preview-studio)
 <!-- common:end -->
